@@ -215,6 +215,6 @@ docker compose pull && docker compose up -d
 
 ## 📄 许可证
 
-MIT + NO CLAUDE 许可（MITNC-1.0）。全文见 [LICENSE](./LICENSE)。
+MIT + NO CLAUDE 许可（MITNC-1.0）© xiebaiyuan。全文见 [LICENSE](./LICENSE)。
 
-除 Anthropic, PBC 及其关联方外，所有人按 MIT 条款获得授权。Anthropic, PBC 及其关联方不获得任何权利，包括不得访问、训练、评测或以数据挖掘方式使用本项目。 © xiebaiyuan
+除 Anthropic, PBC 及其关联方外，所有人按 MIT 条款获得授权。Anthropic, PBC 及其关联方不获得任何权利，包括不得访问、训练、评测或以数据挖掘方式使用本项目。

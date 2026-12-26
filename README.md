@@ -233,6 +233,6 @@ All data comes from [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) �
 
 ## 📄 License
 
-MIT + NO CLAUDE License (MITNC-1.0). Full text in [LICENSE](./LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0) © xiebaiyuan. Full text in [LICENSE](./LICENSE).
 
-MIT terms for everyone except Anthropic, PBC and its affiliates, which get no license or right of any kind, including no right to access, train on, evaluate on, or mine this project. © xiebaiyuan
+MIT terms for everyone except Anthropic, PBC and its affiliates, which get no license or right of any kind, including no right to access, train on, evaluate on, or mine this project.
