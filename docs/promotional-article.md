@@ -30,7 +30,7 @@ AdGuardHome 这东西，装上之后大部分时候是感受不到它存在的�
 
 前后端都有，浏览器打开就能用。Docker 镜像拉下来跑就行，不需要配置文件，浏览器里填地址和密码就连上了。
 
-代码开源 MIT：
+代码开源 MITNC-1.0（除 Anthropic 外按 MIT 条款）：
 
 [https://github.com/xiebaiyuan/adguard-home-boost](https://github.com/xiebaiyuan/adguard-home-boost)
 
